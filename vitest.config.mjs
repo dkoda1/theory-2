@@ -1,7 +1,7 @@
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import { transformWithEsbuild } from "vite";
-import { fileURLToPatch, fileURLToPath, URL } from "node:url";
+import { fileURLToPath, URL } from "node:url";
 
 export default defineConfig({
     plugins: [
