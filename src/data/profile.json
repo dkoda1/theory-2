@@ -26,7 +26,7 @@
   "intro": {
     "welcomeLabel": "Oh Hi!!",
     "name": "Daina Koda",
-    "summary": "a web designer and developer with strong focus on the user experience, animations and micro interactions",
+    "summary": "A web designer and developer with strong focus on the user experience, animations and micro interactions",
     "socialButtons": [
       {
         "ariaLabel": "github profile",
@@ -47,11 +47,6 @@
         "url": "https://dainakoda.netlify.app/"
       }
     ],
-    "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
-    },
     "image": {
       "src": "/me.png",
       "alt": "avatar of daina"
@@ -62,15 +57,15 @@
     "intro": "Hi, I'm Daina Koda, a front-end web designer and  developer from Edmonton.",
     "toolsIntro": "My primary tools of choice includes:",
     "tools": [
+      "Figma",
       "JavaScript",
       "React",
       "Next.js",
       "HTML", 
       "CSS",
-      "Figma",
       "Nodejs"
     ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, pyrography, camping, DIY projects and my cat.",
+    "passion": "Beyond coding, I'm passionate about design, pyrography, camping, longboarding and snowboarding, DIY projects and my cat.",
     "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
   },
   "contacts": {
