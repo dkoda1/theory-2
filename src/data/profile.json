@@ -96,9 +96,9 @@
   },
   "now": {
     "title": "Smoken Pyrography",
-    "helpLabel": "Owner and Artist at Smoken Pyrgaphy since 2020",
-    "helpUrl": "https://sive.rs/nowff",
-    "status": "Currently working fulltime"
+    "helpLabel": "Custom Designed and Hand-burned woodburnt art",
+    "helpUrl": "https://smoken-pyrography.netlify.app/",
+    "status": "Owner & Artist est 2020"
   },
   "sections": {
     "schoolAssignment": {
@@ -110,7 +110,7 @@
     "comingSoon": {
       "title": "Coming Soon",
       "message": "Starting Jan 2027",
-      "cta": "Design in progress"
+      "cta": "Bachelor of Business Administration in Marketing"
     }
   }
 }
