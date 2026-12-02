@@ -87,10 +87,6 @@
       {
         "label": "Github",
         "url": "https://github.com/dkoda1"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
       }
     ]
   },
@@ -99,14 +95,14 @@
     "zone": "America/Edmonton"
   },
   "now": {
-    "title": "Now",
-    "helpLabel": "what's that ?",
+    "title": "Smoken Pyrography",
+    "helpLabel": "Owner and Artist at Smoken Pyrgaphy since 2020",
     "helpUrl": "https://sive.rs/nowff",
     "status": "Currently working fulltime"
   },
   "sections": {
     "schoolAssignment": {
-      "title": "Web Design and Development",
+      "title": "NAIT's DMIT Legacy Web Design and Development Program",
       "href": "https://www.nait.ca/nait/marketing/new-media-and-it-programs",
       "target": "_blank",
       "placeholder": "Final Graduating Class"
