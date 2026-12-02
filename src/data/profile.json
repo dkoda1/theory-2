@@ -41,10 +41,10 @@
         "url": "www.linkedin.com/in/daina-koda/"
       },
       {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
+        "ariaLabel": "personal profile",
+        "screenReaderLabel": "Personal Profile",
         "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
+        "url": "https://dainakoda.netlify.app/"
       }
     ],
     "supportLink": {
