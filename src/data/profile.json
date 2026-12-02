@@ -76,21 +76,21 @@
   "contacts": {
     "title": "Let's start working together!",
     "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
+    "email": "Daina.koda@hotmail.com",
+    "location": "Canada",
     "socialsTitle": "Socials",
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
+        "url": "www.linkedin.com/in/daina-koda/"
       },
       {
         "label": "Github",
-        "url": "https://github.com/Ladvace"
+        "url": "https://github.com/dkoda1"
       },
       {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
+        // "label": "Discord",
+        // "url": "https://discordapp.com/users/163300027618295808"
       }
     ]
   },
@@ -106,7 +106,7 @@
   },
   "sections": {
     "schoolAssignment": {
-      "title": "DMIT-2008 Theory 2",
+      "title": "Web Design and Development",
       "href": "https://www.nait.ca/nait/marketing/new-media-and-it-programs",
       "target": "_blank",
       "placeholder": "Final Graduating Class"
