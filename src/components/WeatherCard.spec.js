@@ -42,7 +42,7 @@ describe("WeatherCard", () => {
             createElement(WeatherCard, {
                 weather: {
                     location: "Edmonton",
-                    error: "Unable to load current weather right now",
+                    error: "Unable to load current weather right now.",
                 },
             })
         );

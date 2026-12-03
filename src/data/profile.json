@@ -38,7 +38,7 @@
         "ariaLabel": "linkedin profile",
         "screenReaderLabel": "Linkedin Profile",
         "icon": "ri:linkedin-box-fill",
-        "url": "www.linkedin.com/in/daina-koda/"
+        "url": "https://www.linkedin.com/in/daina-koda/"
       },
       {
         "ariaLabel": "personal profile",
@@ -77,7 +77,7 @@
     "socialLinks": [
       {
         "label": "Linkedin",
-        "url": "www.linkedin.com/in/daina-koda/"
+        "url": "https://www.linkedin.com/in/daina-koda/"
       },
       {
         "label": "Github",

@@ -1,5 +1,5 @@
 //src/lib/weather.spec.js
-import { http, HttpResponse } from "msv";
+import { http, HttpResponse } from "msw";
 import { server } from "@/test/msw/server";
 import {
     getWeatherForProfile,
@@ -11,25 +11,25 @@ describe("getWeatherLocationFromProfile", () => {
     it("prefers weather.location when provided", () => {
         const profile = {
             weather: { location: " Edmonton " },
-            timeZone: { zone: America / Edmonton },
+            timeZone: { zone: "America/Edmonton" },
             contacts: { location: " Edmonton " },
         };
-        expect(getWeatherLocationFromProfile(profile)).tobe("Edmonton");
+        expect(getWeatherLocationFromProfile(profile)).toBe("Edmonton");
     });
 
     it("uses city parsed from timeZone.zone when custom location is missing", () => {
         const profile = {
-            timezone: { zone: " America/Edmonton" },
+            timeZone: { zone: " America/Edmonton" },
             contacts: { location: "Edmonton " },
         }
-        expect(getWeatherLocationFromProfile(profile)).tobe("Edmonton");
+        expect(getWeatherLocationFromProfile(profile)).toBe("Edmonton");
     });
 
     it("falls back to contacts.location when timezone data is missing", () => {
         const profile = {
             contacts: { location: "Edmonton" },
         };
-        expect(getWeatherLocationFromProfile(profile)).tobe("Edmonton");
+        expect(getWeatherLocationFromProfile(profile)).toBe("Edmonton");
     });
 });
 
@@ -75,7 +75,7 @@ describe("getWeatherForProfile", () => {
     });
     it("returns a fallback error when the weather API fails", async () => {
         server.use(
-            HttpResponse.get(
+            http.get(
                 "https://api.openweathermap.org/data/2.5/weather",
                 () => new HttpResponse(null, { status: 500 })
             )
@@ -85,7 +85,7 @@ describe("getWeatherForProfile", () => {
 
         expect(result).toEqual({
             location: "Edmonton",
-            error: "Unable to load current weather right now",
+            error: "Unable to load current weather right now.",
         });
     });
 });

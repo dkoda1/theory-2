@@ -47,7 +47,7 @@ export async function getWeatherForProfile(profile, apiKey) {
         const current = data?.weather?.[0] || {};
         const locationLabel = [data?.name, data?.sys?.country]
             .filter(Boolean)
-            .join(" ");
+            .join(", ");
 
         return {
             location: locationLabel || location,

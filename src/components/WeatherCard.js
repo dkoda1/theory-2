@@ -1,5 +1,4 @@
 //src/components/WeatherCard.js
-import { P } from "vitest/dist/chunks/plugin.d.Bx2wJglX";
 import Card from "./Card";
 import Image from "next/image";
 
@@ -8,7 +7,7 @@ function formatTemperature(temperatureC) {
         return "--";
     }
 
-    return `${Math.round(temperatureC)}`;
+    return `${Math.round(temperatureC)}C`;
 }
 
 export default function WeatherCard({ weather }) {
@@ -20,7 +19,7 @@ export default function WeatherCard({ weather }) {
     return (
         <Card colSpan='md:col-span-1' rowSpan="md:row-span-2" title='Current Weather'>
             <div className="flex h-full flex-col justify-between gap-4">
-                <p className="text-xs text-neureal-400">
+                <p className="text-xs text-neutral-400">
                     {weather?.location || "Location unavailable"}
                 </p>
                 {hasWeather ? (
@@ -28,7 +27,7 @@ export default function WeatherCard({ weather }) {
                         {weather.iconUrl ? (
                             <Image
                                 alt={weather.description}
-                                className='h-16 w-16 onject-contain'
+                                className='h-16 w-16 object-contain'
                                 height={64}
                                 src={weather.iconUrl}
                                 width={64}
@@ -37,13 +36,16 @@ export default function WeatherCard({ weather }) {
                         ) : null}
                         <div className="flex flex-col">
                             <p className="text-3xl leading-none font-serif">
+                                {formatTemperature(weather.temperatureC)}
+                            </p>
+                            <p className="text-sm text-neutral-300">
                                 {weather.description}
                             </p>
                         </div>
                     </div>
                 ) : (
                     <p className="text-sm font-light text-neutral-300">
-                        {weather?. || "Weather data unavailable."}
+                        {weather?.error || "Weather data unavailable."}
                     </p>
                 )}
             </div>

@@ -1,6 +1,6 @@
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
-import { transformWithEsbuild } from "vite";
+import { transformWithOxc } from "vite";
 import { fileURLToPath, URL } from "node:url";
 
 export default defineConfig({
@@ -8,14 +8,14 @@ export default defineConfig({
         {
             name: "treat-src-js-as-jsx",
             enforce: "pre",
-            async transformCode(code, id) {
+            async transform(code, id) {
                 if (!/src[\\/].*\.js$/.test(id) || id.includes("node_modules")) {
                     return null;
                 }
                 
-                return transformWithEsbuild(code, id, {
-                    loader: "jsx",
-                    jsx: "automatic",
+                return transformWithOxc(code, id, {
+                    lang: "jsx",
+                    jsx: { runtime: "automatic" },
                 });
             },
         },
