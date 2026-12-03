@@ -2,7 +2,7 @@
 
 > Student Name: **Daina Koda dkoda1**
 
-![Website Screenshot](./public/preview.png/)
+![Website Screenshot](./public/preview.png)
 
 In this assignment, you will demonstrate your ability to
 
